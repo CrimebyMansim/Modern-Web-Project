@@ -1,0 +1,158 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+/* border: 2px red solid; */
+width: 100%;
+position: relative;
+/* margin-left: 400px; */
+}
+
+.feature_product{
+    /* width: 1000px; */
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    background-color: rgb(213, 206, 206);
+    margin: auto;
+    gap: 5px;
+    margin-left: 320px;
+    margin-right: 320px;
+}
+
+.feature_product_box{
+    margin: 15px;
+    padding: 10px;
+    height: 300px;
+    width: 230px;
+    border: 2px red solid;
+    background-color: wheat;
+    position: relative;
+    border-radius: 10px;
+}
+
+/* Tablet */
+@media(max-width:768px){
+    .feature_product{
+        grid-template-columns: repeat(4,1fr);
+    }
+}
+
+/* Large mobile */
+@media(max-width:600px){
+    .feature_product{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+/* Mobile */
+@media(max-width:480px){
+    .feature_product{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+/* ok */
+
+.twentyoff{
+    width: 70px;
+    /* border: 2px solid red; */
+    border-radius: 2px 7px 7px 2px;
+    background-color: rgb(223, 42, 42);
+    position: absolute;
+    top: 3px;
+    left: 0px;
+    color: white;
+    padding: 2px 2px 2px 15px;
+}
+
+.fp_heartimg img{
+    width: 35px;
+    height: 35px;
+    /* border: 2px solid red; */
+    border-radius: 30px;
+    position: absolute;
+    top: 3px;
+    right: 5px;
+    /* color: white; */
+    /* padding: 2px 2px 2px 15px; */
+}
+
+/* ok */
+#feature_product{
+    margin-left: 330px;
+    height: 30px;
+    font-weight: 600;
+    font-size: 20px;
+    /* margin: 0px 0px 0px 20px; */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+/* img */
+.feature_product_box img{
+    margin: 2px 10px 0px 15px;
+}
+
+.feature_product_box p{
+    /* margin: 5px; */
+    position: absolute;
+    bottom: 50px;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.feature_product_box p b{
+    margin-left: 60px;
+    /* border: 2px solid royalblue; */
+    color: blueviolet;
+}
+
+/* start the circle work */
+/* three circle box_box .ok  */
+.fp_circle_box{
+    position: absolute;
+    /* border: 2px solid maroon; */
+    height:50px;
+    width: 60px;
+    left: 10px;
+    bottom: 5px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.fp_circle{
+    margin: 10px 0px 0px 0px;
+    /* padding: 0px 1px 0px 1px; */
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    /* border: 2px solid rgb(18, 18, 164); */
+    background-color: purple;
+}
+
+/* size like (S M L) sizees */
+.fp_size_box{
+    position: absolute;
+    /* border: 2px solid rgb(11, 65, 227); */
+    height:50px;
+    width: 70px;
+    bottom: 2px;
+    left: 133px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.fp_size{
+    justify-content: center;
+    align-items: center;
+    margin: 10px 2px 30px 2px;
+    padding: 1px 1px 1px 3px;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    border: 3px solid purple;
+}

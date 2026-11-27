@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.my_box{
+    width: 100%;
+    margin: 0px 100px 50px 100px;
+    padding: 50px 100px 50px 50px;
+    /* height: 400px; */
+    display: flex;
+    justify-content: center;
+    background-image: url(/image/blue2.jpg);
+    /* background-repeat: no-repeat; */
+    /* background-position:center; */
+    color: whitesmoke;
+}
+
+.input_box{
+    /* border: 2px dotted red; */
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+.extra_margin{
+    margin-left: 100px;
+}
+
+button{
+    background-color: maroon;
+    color: whitesmoke;
+
+   border: 2PX solid red;
+   border-radius: 10px;
+   height: 30px;
+   width: 120px;
+   margin: 10px; 
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    font-size: 50px;
+    background-color: royalblue;
+    color: whitesmoke;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.index2_fift_container{
+    position: relative;
+    /* border: 2px red solid; */
+
+}
+
+.index2_footer_box1{
+    position: absolute;
+    font-size: 15px;
+    /* border: 2px red solid; */
+    /* top: 10px; */
+    left: 300px;
+}
+.index2_footer_box2{
+    position: absolute;
+    /* border: 2px red solid; */
+    /* top: 1050px; */
+    left: 600px;
+}
+.index2_footer_box3{
+    position: absolute;
+    /* border: 2px red solid; */
+    /* top: 1050px; */
+    right: 600px;
+    
+}
+
+#copy_icon_last{
+    /* position: absolute; */
+    /* top: 980px; */
+    margin-top: 180px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+
+}
